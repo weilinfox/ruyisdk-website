@@ -7,7 +7,7 @@
       "name": "xen0n",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1175567?v=4",
       "github": "https://github.com/xen0n",
-      "contributions": 2413
+      "contributions": 2450
     },
     {
       "id": 54651938,
@@ -52,6 +52,13 @@
       "contributions": 116
     },
     {
+      "id": 95552651,
+      "name": "sisungo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/95552651?v=4",
+      "github": "https://github.com/sisungo",
+      "contributions": 82
+    },
+    {
       "id": 22784008,
       "name": "aisuneko",
       "avatarUrl": "https://avatars.githubusercontent.com/u/22784008?v=4",
@@ -71,13 +78,6 @@
       "avatarUrl": "https://avatars.githubusercontent.com/u/16155165?v=4",
       "github": "https://github.com/ArchFeh",
       "contributions": 80
-    },
-    {
-      "id": 95552651,
-      "name": "sisungo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/95552651?v=4",
-      "github": "https://github.com/sisungo",
-      "contributions": 76
     },
     {
       "id": 198067605,
@@ -157,6 +157,13 @@
       "contributions": 20
     },
     {
+      "id": 101803232,
+      "name": "DuoQilai",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/101803232?v=4",
+      "github": "https://github.com/DuoQilai",
+      "contributions": 19
+    },
+    {
       "id": 51986002,
       "name": "iexplore123",
       "avatarUrl": "https://avatars.githubusercontent.com/u/51986002?v=4",
@@ -185,13 +192,6 @@
       "contributions": 17
     },
     {
-      "id": 101803232,
-      "name": "DuoQilai",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/101803232?v=4",
-      "github": "https://github.com/DuoQilai",
-      "contributions": 16
-    },
-    {
       "id": 43837589,
       "name": "joy2myself",
       "avatarUrl": "https://avatars.githubusercontent.com/u/43837589?v=4",
@@ -210,6 +210,13 @@
       "name": "RealFYang",
       "avatarUrl": "https://avatars.githubusercontent.com/u/70937056?v=4",
       "github": "https://github.com/RealFYang",
+      "contributions": 14
+    },
+    {
+      "id": 53076703,
+      "name": "MalachiteN",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/53076703?v=4",
+      "github": "https://github.com/MalachiteN",
       "contributions": 14
     },
     {
@@ -280,13 +287,6 @@
       "name": "Sebastianhayashi",
       "avatarUrl": "https://avatars.githubusercontent.com/u/172239551?v=4",
       "github": "https://github.com/Sebastianhayashi",
-      "contributions": 8
-    },
-    {
-      "id": 53076703,
-      "name": "MalachiteN",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/53076703?v=4",
-      "github": "https://github.com/MalachiteN",
       "contributions": 8
     },
     {
@@ -530,7 +530,7 @@
   ],
   "totals": {
     "contributors": 75,
-    "commits": 5307,
+    "commits": 5359,
     "pullRequests": 2503,
     "issues": 96,
     "stars": 127,
@@ -538,7 +538,7 @@
     "watches": 20
   },
   "ruyisdk_org_data": {
-    "generatedAt": "2026-11-20T07:20:01.488Z",
+    "generatedAt": "2026-12-04T10:14:15.816Z",
     "source": "https://ruyisdk.org/contributors"
   }
 }
